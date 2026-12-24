@@ -282,3 +282,7 @@ The objective of this level is to sharpen your knowledge that you have accumulat
 18. Link for 500+ ML+DL projects - https://github.com/ashishpatel26/500-AI-Machine-learning-Deep-learning-Computer-vision-NLP-Projects-with-code
 
 
+
+be consistance to to learn every thing you want 
+
+
